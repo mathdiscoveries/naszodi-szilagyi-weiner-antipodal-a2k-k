@@ -1,0 +1,199 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Antipodal Sets of Rank k in Dimension 2k"
+  description: "A set S in R^d is antipodal of rank k if, for every k + 1 points of S, some affine map sends conv(S) into the standard k-simplex and those points one-to-one onto its vertices (Naszódi, Szilágyi, and Weiner, Mathematika 71(4) 2025, e70046; arXiv:2307.16857v3). This pure-kernel Lean 4 package proves unconditionally that the largest such set in R^(2k) has exactly 2k + 2 points for every integer k >= 1, and in particular 6 points for k = 2 in R^4. The lower bound constructs the free sum of two centered k-simplices in complementary k-planes; the upper bound proves via affine dependences that any (2k + 3)-point rank-k antipodal set has affine dimension at least 2k + 1. All 5 main theorems designated for comparison and 4 supporting theorems are proved with zero sorry in the proved library, zero native_decide, and standard axioms only. Covers non-strict antipodality only (strict and Erdős variants are outside scope); A(3k, k) for k >= 2 remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.MG", "math.CO"]
+  msc2020: ["52C17", "52B05"]
+
+sources:
+  - title: "Antipodal sets of rank k in dimension 2k: A(2k, k) = 2k + 2"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k"
+    type: paper
+    location: "https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding proving A(2k, k) = 2k + 2 for every k >= 1 and A(4, 2) = 6 (5 compared main theorems and 4 supporting theorems, zero external Lean barriers). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Higher rank antipodality"
+    authors:
+      - "Márton Naszódi"
+      - "Zsombor Szilágyi"
+      - "Mihály Weiner"
+    id: "https://doi.org/10.1112/mtk.70046"
+    type: paper
+    location: "Mathematika 71 (2025), no. 4, e70046 (doi:10.1112/mtk.70046; arXiv:2307.16857v3)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Full text of both arXiv:2307.16857v3 and the 12-page open-access Mathematika 71(4) (2025) e70046 article (doi:10.1112/mtk.70046) read. Source of the non-strict rank-k antipodality definition (p. 2), Theorems 1-2 (pp. 2-3), and the published p. 4 (arXiv v3 p. 3) remark on rank 2 in dimension 4; it does not state A(2k, k) = 2k + 2."
+  - title: "Über zwei Probleme bezüglich konvexer Körper von P. Erdös und von V. L. Klee"
+    authors:
+      - "L. Danzer"
+      - "B. Grünbaum"
+    id: "https://doi.org/10.1007/BF01193107"
+    type: paper
+    location: "Math. Z. 79 (1962), 95-99 (doi:10.1007/BF01193107; Göttingen GDZ PPN266833020_0079)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Full 5-page text read via the Göttingen GDZ institutional archive (PPN266833020_0079). Satz IIa-IIb (pp. 96, 98) prove the sharp bound 2^d on pairwise antipodal sets (k = 1) and characterize equality by parallelotopes."
+  - title: "Classical, quantum, and general probabilistic state-discrimination profiles"
+    authors:
+      - "Mihály Weiner"
+    id: "https://arxiv.org/abs/2609.17920"
+    type: paper
+    location: "arXiv:2609.17920 (2026)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Recent 2026 follow-up citing Naszódi, Szilágyi, and Weiner (2025) on higher-rank antipodality and minimal-dimensional realization without determining A(2k, k) (Sections 4.3 and 9 read directly)."
+  - title: "Mathematical problems in quantum state discrimination and mutually unbiased bases"
+    authors:
+      - "Zsombor Szilágyi"
+    id: "https://repozitorium.omikk.bme.hu/bitstreams/ea0b9a87-a7da-43b5-a71a-1fdb80b94dca/download"
+    type: other
+    location: "PhD dissertation, Budapest University of Technology and Economics (BME), 2026, Chapter II, p. 43"
+    relationship: background
+    author_endorsement: n/a
+    note: "Chapter II incorporates Mathematika 71(4) e70046 and reproduces the open remark on a six-point rank-2 antipodal set in R^4 (p. 43) and open higher-rank questions (Section II.7)."
+  - title: "Unsolved problems in intuitive geometry"
+    authors:
+      - "V. Klee"
+    id: "Klee (1960)"
+    type: other
+    location: "Mimeographed lecture notes, Seattle (1960)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Origin of pairwise antipodality (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "Strictly antipodal sets"
+    authors:
+      - "B. Grünbaum"
+    id: "https://doi.org/10.1007/BF02759795"
+    type: paper
+    location: "Israel J. Math. 1 (1963), 5-10"
+    relationship: background
+    author_endorsement: n/a
+    note: "Introduces strictly antipodal sets, contrasted with non-strict Klee-type antipodality (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "Convex Polytopes"
+    authors:
+      - "B. Grünbaum"
+    id: "https://doi.org/10.1007/978-1-4613-0019-9"
+    type: book
+    location: "Graduate Texts in Mathematics 221, 2nd ed., Springer (2003)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Background on k-neighborly polytopes and Gale diagrams (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "New bounds for perfect hashing via information theory"
+    authors:
+      - "J. Körner"
+      - "K. Marton"
+    id: "https://doi.org/10.1016/S0195-6698(88)80048-9"
+    type: paper
+    location: "European J. Combin. 9 (1988), no. 6, 523-530"
+    relationship: background
+    author_endorsement: n/a
+    note: "Random-coding lower bound for perfect (b, 3)-hash codes used in the hash-lifting consequence (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "A post-quantum associative memory"
+    authors:
+      - "L. Lami"
+      - "D. Goldwater"
+      - "G. Adesso"
+    id: "https://doi.org/10.1088/1751-8121/acfeb7"
+    type: paper
+    location: "J. Phys. A: Math. Theor. 56 (2023), no. 45, 455304"
+    relationship: background
+    author_endorsement: n/a
+    note: "General probability theory motivation for higher-rank antipodality (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "Beating the probabilistic lower bound on perfect hashing"
+    authors:
+      - "C. Xing"
+      - "C. Yuan"
+    id: "https://doi.org/10.1137/1.9781611976465.3"
+    type: paper
+    location: "Proc. 2021 ACM-SIAM Symp. Discrete Algorithms (SODA), 33-41"
+    relationship: background
+    author_endorsement: n/a
+    note: "Perfect hash constructions exceeding random-coding asymptotic rates (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "Improved bounds for (b, k)-hashing"
+    authors:
+      - "S. Della Fiore"
+      - "S. Costa"
+      - "M. Dalai"
+    id: "https://doi.org/10.1109/TIT.2022.3167608"
+    type: paper
+    location: "IEEE Trans. Inform. Theory 68 (2022), no. 8, 4983-4997"
+    relationship: background
+    author_endorsement: n/a
+    note: "Upper bounds on (b, k)-hash rates constraining hash-lifting constructions for k > 2 (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "Realization of an arbitrary structure of perfect distinguishability of states in general probability theory"
+    authors:
+      - "Mihály Weiner"
+    id: "https://doi.org/10.1142/S0129055X2450051X"
+    type: paper
+    location: "Rev. Math. Phys. 37 (2025), no. 8, 2450051"
+    relationship: background
+    author_endorsement: n/a
+    note: "Realization of arbitrary independence systems of jointly antipodal tuples in convex state spaces (secondary citation via Naszódi, Szilágyi, and Weiner 2025)."
+  - title: "Explicit constructions of centrally symmetric k-neighborly polytopes and large strictly antipodal sets"
+    authors:
+      - "Alexander Barvinok"
+      - "Seung Jin Lee"
+      - "Isabella Novik"
+    id: "https://arxiv.org/abs/1203.6867"
+    type: paper
+    location: "arXiv:1203.6867 (2012)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Constructs centrally symmetric k-neighborly polytopes and large strictly pairwise (rank-1) antipodal sets; contrasted with non-strict higher-rank antipodality in the companion literature search log."
+
+related_formalizations: []
+
+status:
+  scope: "Complete pure-kernel Lean 4.35 + Mathlib formalization proving all 5 main theorems designated for comparison (M1, M2, M2', M3, M4) and all 4 supporting theorems (S1-S4) unconditionally. Zero sorry outside the specification placeholders, zero native_decide, standard axioms {propext, Classical.choice, Quot.sound} only. Covers non-strict (Klee-type) rank-k antipodality only (strict and Erdős variants are outside scope); A(3k, k) for k >= 2 remains open."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and AntipodalRank/Verify.lean axiom checks on the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are not archived in this repository."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The paper takes an affine map on S or conv(S); the Lean definition takes an affine map on the whole space, which is equivalent because an affine map on a convex hull extends. A(d, k) is expressed as the greatest element of the set of sizes of finite antipodal sets, and a separate statement covers sets not assumed finite. Sets with at most k points count as antipodal of rank k because the condition is empty for them."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity checks)"
+  notes: "An automated statement-fidelity review compared all 9 theorem statements (5 main, 4 supporting) and all 4 specification definitions against the claims ledger and statement back-translation, with 0 blocking issues and 9/9 exact matches. Mechanically, AntipodalRank/receipt.json pins a passing Lean 4.35.0 kernel build of the proved library (AntipodalRank, AntipodalRank/Verify.lean, and the pre-export AntipodalRank/Sanity.lean), and AntipodalRank/axioms.out records standard-axiom-only checks for all 9 named library theorems (zero sorry in the proved library, zero native_decide). Solution.lean is a pure re-export wrapper omitted from the reader-copy receipt inputs, and the reader-copy import rewrite in AntipodalRank/Sanity.lean is tracked in READER_CHECKSUMS.json. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "AntipodalRank"
+  theorems:
+    - name: "exists_isAntipodalOfRank_card_eq"
+      informal: "For every integer k >= 1 there is a set of exactly 2k + 2 points in R^(2k) that is antipodal of rank k."
+    - name: "card_le_of_isAntipodalOfRank"
+      informal: "For every integer k >= 1, every finite set in R^(2k) that is antipodal of rank k has at most 2k + 2 points."
+    - name: "exists_finset_eq_and_card_le"
+      informal: "For every integer k >= 1, every set in R^(2k) that is antipodal of rank k is finite and has at most 2k + 2 points."
+    - name: "isGreatest_antipodalSizes"
+      informal: "For every integer k >= 1, the largest size of a set in R^(2k) that is antipodal of rank k is 2k + 2."
+    - name: "isGreatest_antipodalSizes_four_two"
+      informal: "The largest size of a set in R^4 that is antipodal of rank 2 is 6."

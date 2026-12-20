@@ -1,0 +1,804 @@
+{
+  "status": "PASS",
+  "verify_file": "AntipodalRank/Verify.lean",
+  "declarations_verified": 9,
+  "axioms_stdout_sha256": "84c78d2e237ad17ef4af48693bcf1576e25514390fba0c76696b544c718c5309",
+  "kernel_bound": true,
+  "spec_footguns": [],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 9,
+    "exact_lean_claims": 9,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 9,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": "∀ (k : Nat),   instLENat.le 1 k →     Exists fun S =>       And (AntipodalRank.IsAntipodalOfRank k (Finset.instSetLike.coe S))         (Eq S.card (instHAdd.hAdd (instHMul.hMul 2 k) 2))",
+      "AntipodalRank.card_le_of_isAntipodalOfRank": "∀ (k : Nat),   instLENat.le 1 k →     ∀ (S : Finset (Fin (instHMul.hMul 2 k) → Real)),       AntipodalRank.IsAntipodalOfRank k (Finset.instSetLike.coe S) →         instLENat.le S.card (instHAdd.hAdd (instHMul.hMul 2 k) 2)",
+      "AntipodalRank.exists_finset_eq_and_card_le": "∀ (k : Nat),   instLENat.le 1 k →     ∀ (S : Set (Fin (instHMul.hMul 2 k) → Real)),       AntipodalRank.IsAntipodalOfRank k S →         Exists fun T =>           And (Eq (Finset.instSetLike.coe T) S) (instLENat.le T.card (instHAdd.hAdd (instHMul.hMul 2 k) 2))",
+      "AntipodalRank.isGreatest_antipodalSizes": "∀ (k : Nat),   instLENat.le 1 k →     IsGreatest (AntipodalRank.antipodalSizes (instHMul.hMul 2 k) k) (instHAdd.hAdd (instHMul.hMul 2 k) 2)",
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": "IsGreatest (AntipodalRank.antipodalSizes 4 2) 6",
+      "AntipodalRank.isAntipodalOfRank_mono": "∀ {d k : Nat} {S T : Set (Fin d → Real)},   AntipodalRank.IsAntipodalOfRank k S → Set.instLE.le T S → AntipodalRank.IsAntipodalOfRank k T",
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": "∀ {d k : Nat} {S : Finset (Fin d → Real)},   AntipodalRank.IsAntipodalOfRank k (Finset.instSetLike.coe S) →     instLENat.le (instHAdd.hAdd k 1) S.card →       ∀ {α : (Fin d → Real) → Real},         AntipodalRank.IsAffineDependence S α →           (Exists fun v => And (SetLike.instMembership.mem S v) (Ne (α v) 0)) →             And (instLENat.le (instHAdd.hAdd k 1) (Finset.filter (fun v => Real.instLT.lt 0 (α v)) S).card)               (instLENat.le (instHAdd.hAdd k 1) (Finset.filter (fun v => Real.instLT.lt (α v) 0) S).card)",
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": "∀ {d k : Nat} {S : Finset (Fin d → Real)},   AntipodalRank.IsAntipodalOfRank k (Finset.instSetLike.coe S) →     ∀ {α : (Fin d → Real) → Real},       AntipodalRank.IsAffineDependence S α →         Eq (Finset.filter (fun v => Real.instLT.lt 0 (α v)) S).card (instHAdd.hAdd k 1) →           Eq (Finset.filter (fun v => Real.instLT.lt (α v) 0) S).card (instHAdd.hAdd k 1) →             Exists fun c =>               And (Real.instLT.lt 0 c)                 (∀ (v : Fin d → Real),                   SetLike.instMembership.mem S v → Or (Eq (α v) c) (Or (Eq (α v) (Real.instNeg.neg c)) (Eq (α v) 0)))",
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": "∀ {d k : Nat},   instLENat.le 1 k →     ∀ {S : Finset (Fin d → Real)},       AntipodalRank.IsAntipodalOfRank k (Finset.instSetLike.coe S) →         Eq S.card (instHAdd.hAdd (instHMul.hMul 2 k) 3) →           instLENat.le (instHAdd.hAdd (instHMul.hMul 2 k) 1)             (Module.finrank Real               (Subtype fun x => SetLike.instMembership.mem (vectorSpan Real (Finset.instSetLike.coe S)) x))"
+    },
+    "verify_axiom_queries_count": 9,
+    "trusted_definition_surface": [
+      "AntipodalRank.IsAffineDependence (AntipodalRank.Defs)",
+      "AntipodalRank.IsAntipodalOfRank (AntipodalRank.Defs)",
+      "AntipodalRank.antipodalSizes (AntipodalRank.Defs)",
+      "AntipodalRank.simplexVertices (AntipodalRank.Defs)"
+    ],
+    "custom_definition_count": 4,
+    "spec_comparator_checked": 13,
+    "spec_comparator_theorems_checked": 9,
+    "spec_comparator_definitions_checked": 4,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "statements": {
+      "AntipodalRank.isAntipodalOfRank_mono": "∀ {d k : ℕ} {S T : Set (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k S → T ⊆ S → AntipodalRank.IsAntipodalOfRank k T",
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": "∀ {d k : ℕ} {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k ↑S → k + 1 ≤ S.card → ∀ {α : (Fin d → ℝ) → ℝ}, AntipodalRank.IsAffineDependence S α → (∃ v ∈ S, α v ≠ 0) → k + 1 ≤ {v ∈ S | 0 < α v}.card ∧ k + 1 ≤ {v ∈ S | α v < 0}.card",
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": "∀ {d k : ℕ} {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k ↑S → ∀ {α : (Fin d → ℝ) → ℝ}, AntipodalRank.IsAffineDependence S α → {v ∈ S | 0 < α v}.card = k + 1 → {v ∈ S | α v < 0}.card = k + 1 → ∃ (c : ℝ), 0 < c ∧ ∀ v ∈ S, α v = c ∨ α v = -c ∨ α v = 0",
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": "∀ {d k : ℕ}, 1 ≤ k → ∀ {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k ↑S → S.card = 2 * k + 3 → 2 * k + 1 ≤ Module.finrank ℝ ↥(vectorSpan ℝ ↑S)",
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": "∀ (k : ℕ), 1 ≤ k → ∃ (S : Finset (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k ↑S ∧ S.card = 2 * k + 2",
+      "AntipodalRank.card_le_of_isAntipodalOfRank": "∀ (k : ℕ), 1 ≤ k → ∀ (S : Finset (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k ↑S → S.card ≤ 2 * k + 2",
+      "AntipodalRank.exists_finset_eq_and_card_le": "∀ (k : ℕ), 1 ≤ k → ∀ (S : Set (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k S → ∃ (T : Finset (Fin (2 * k) → ℝ)), ↑T = S ∧ T.card ≤ 2 * k + 2",
+      "AntipodalRank.isGreatest_antipodalSizes": "∀ (k : ℕ), 1 ≤ k → IsGreatest (AntipodalRank.antipodalSizes (2 * k) k) (2 * k + 2)",
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": "IsGreatest (AntipodalRank.antipodalSizes 4 2) 6"
+    },
+    "statement_sha256": {
+      "AntipodalRank.isAntipodalOfRank_mono": "eff149480f8656475f3bb5d530f50ed979396bc59fe03ed8c575497c84f6c7c4",
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": "e2b8ab2c34fbe2d1e250c02cff3d9140814d732cd72a2de83adf0dabfc206468",
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": "f66620b8b30b9ecb22e45f85257262c123bec04e1827176b687dccd68fc4a4c6",
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": "6a379437f85b82aeb2c20e4c5bcf6e0042cbf04cef366c1b132459e8b9c9b936",
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": "e0a28d353d5d8538ad3d115f17e28e8fbadeeb581df43ca599d1796e392841de",
+      "AntipodalRank.card_le_of_isAntipodalOfRank": "05f78fe66b43d85cd86d3c72a51a64b29121e8ca293bf42ff6992da06481dd0b",
+      "AntipodalRank.exists_finset_eq_and_card_le": "c3443791065da9f149f2c19d05d6f9b86bff5665313f140b84970c04202e8f54",
+      "AntipodalRank.isGreatest_antipodalSizes": "e2429ada21369b374fbc66a8902c06ebeae46b9fff2c953cefca7066c64d0055",
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": "3ef1c2e9571e0aa5a7a7ecae29e2a8755d4e6451d21fe6a4082c34f036e3b25e"
+    },
+    "binders": {
+      "AntipodalRank.isAntipodalOfRank_mono": 9,
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": 8,
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": 8,
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": 6,
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": 2,
+      "AntipodalRank.card_le_of_isAntipodalOfRank": 4,
+      "AntipodalRank.exists_finset_eq_and_card_le": 4,
+      "AntipodalRank.isGreatest_antipodalSizes": 2,
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": 0
+    },
+    "witness_coverage": {
+      "AntipodalRank.isAntipodalOfRank_mono": "required",
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": "required",
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": "required",
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": "required",
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": "required",
+      "AntipodalRank.card_le_of_isAntipodalOfRank": "required",
+      "AntipodalRank.exists_finset_eq_and_card_le": "required",
+      "AntipodalRank.isGreatest_antipodalSizes": "required",
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": "inapplicable"
+    },
+    "nonvacuity": {
+      "AntipodalRank.isAntipodalOfRank_mono": "∃ (d : ℕ) (k : ℕ) (S : Set (Fin d → ℝ)) (T : Set (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k S) (_ : T ⊆ S) (Q : Finset (Fin d → ℝ)) (_ : ↑Q ⊆ T) (_ : Q.card = k + 1), True",
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": "∃ (d : ℕ) (k : ℕ) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (_ : k + 1 ≤ S.card) (α : (Fin d → ℝ) → ℝ) (_ : AntipodalRank.IsAffineDependence S α) (_ : ∃ v ∈ S, α v ≠ 0), True",
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": "∃ (d : ℕ) (k : ℕ) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (α : (Fin d → ℝ) → ℝ) (_ : AntipodalRank.IsAffineDependence S α) (_ : {v ∈ S | 0 < α v}.card = k + 1) (_ : {v ∈ S | α v < 0}.card = k + 1), True",
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": "∃ (d : ℕ) (k : ℕ) (_ : 1 ≤ k) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (_ : S.card = 2 * k + 3), True",
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": "∃ (k : ℕ) (_ : 1 ≤ k), True",
+      "AntipodalRank.card_le_of_isAntipodalOfRank": "∃ (k : ℕ) (_ : 1 ≤ k) (S : Finset (Fin (2 * k) → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S), True",
+      "AntipodalRank.exists_finset_eq_and_card_le": "∃ (k : ℕ) (_ : 1 ≤ k) (S : Set (Fin (2 * k) → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k S), True",
+      "AntipodalRank.isGreatest_antipodalSizes": "∃ (k : ℕ) (_ : 1 ≤ k), True",
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": "True"
+    },
+    "witnesses": {
+      "AntipodalRank.card_le_of_isAntipodalOfRank": [
+        "AntipodalRank.witness_card_le_of_isAntipodalOfRank"
+      ],
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": [
+        "AntipodalRank.witness_card_pos_and_card_neg_of_isAffineDependence"
+      ],
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": [
+        "AntipodalRank.witness_exists_abs_eq_of_isAffineDependence"
+      ],
+      "AntipodalRank.exists_finset_eq_and_card_le": [
+        "AntipodalRank.witness_exists_finset_eq_and_card_le"
+      ],
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": [
+        "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq",
+        "AntipodalRank.witness_isGreatest_antipodalSizes"
+      ],
+      "AntipodalRank.isAntipodalOfRank_mono": [
+        "AntipodalRank.witness_isAntipodalOfRank_mono"
+      ],
+      "AntipodalRank.isGreatest_antipodalSizes": [
+        "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq",
+        "AntipodalRank.witness_isGreatest_antipodalSizes"
+      ],
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": [],
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": [
+        "AntipodalRank.witness_two_mul_add_one_le_finrank_vectorSpan"
+      ]
+    },
+    "surface": [
+      "AntipodalRank.IsAntipodalOfRank",
+      "AntipodalRank.simplexVertices",
+      "AntipodalRank.IsAffineDependence",
+      "AntipodalRank.antipodalSizes"
+    ],
+    "domain_model_surface": [
+      "AntipodalRank.IsAntipodalOfRank",
+      "AntipodalRank.simplexVertices",
+      "AntipodalRank.IsAffineDependence",
+      "AntipodalRank.antipodalSizes"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.witness_exists_finset_eq_and_card_le",
+        "statement": "∃ (k : ℕ) (_ : 1 ≤ k) (S : Set (Fin (2 * k) → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k S), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "AntipodalRank.witness_isGreatest_antipodalSizes",
+        "statement": "∃ (k : ℕ) (_ : 1 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.not_isAntipodalOfRank_one_collinear",
+        "statement": "¬AntipodalRank.IsAntipodalOfRank 1 {![0, 0], ![1, 0], ![2, 0]}"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq",
+        "statement": "∃ (k : ℕ) (_ : 1 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank",
+          "AntipodalRank.IsAffineDependence"
+        ],
+        "name": "AntipodalRank.exists_cross_card_four_and_dependence",
+        "statement": "∃ (S : Finset (Fin 2 → ℝ)), AntipodalRank.IsAntipodalOfRank 1 ↑S ∧ S.card = 4 ∧ ∃ (α : (Fin 2 → ℝ) → ℝ), AntipodalRank.IsAffineDependence S α ∧ (∃ v ∈ S, α v ≠ 0) ∧ {v ∈ S | 0 < α v}.card = 1 + 1 ∧ {v ∈ S | α v < 0}.card = 1 + 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank",
+          "AntipodalRank.IsAffineDependence"
+        ],
+        "name": "AntipodalRank.witness_card_pos_and_card_neg_of_isAffineDependence",
+        "statement": "∃ (d : ℕ) (k : ℕ) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (_ : k + 1 ≤ S.card) (α : (Fin d → ℝ) → ℝ) (_ : AntipodalRank.IsAffineDependence S α) (_ : ∃ v ∈ S, α v ≠ 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AntipodalRank.antipodalSizes"
+        ],
+        "name": "AntipodalRank.two_notMem_antipodalSizes_zero",
+        "statement": "2 ∉ AntipodalRank.antipodalSizes 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.witness_two_mul_add_one_le_finrank_vectorSpan",
+        "statement": "∃ (d : ℕ) (k : ℕ) (_ : 1 ≤ k) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (_ : S.card = 2 * k + 3), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AntipodalRank.simplexVertices"
+        ],
+        "name": "AntipodalRank.zero_notMem_simplexVertices",
+        "statement": "∀ (k : ℕ), 0 ∉ AntipodalRank.simplexVertices k"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.isAntipodalOfRank_one_cross",
+        "statement": "AntipodalRank.IsAntipodalOfRank 1 {![1, 0], ![-1, 0], ![0, 1], ![0, -1]}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.isAntipodalOfRank_of_card_le",
+        "statement": "∀ {d k : ℕ} (S : Finset (Fin d → ℝ)), S.card ≤ k → AntipodalRank.IsAntipodalOfRank k ↑S"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AntipodalRank.IsAffineDependence"
+        ],
+        "name": "AntipodalRank.not_isAffineDependence_singleton_one",
+        "statement": "AntipodalRank.IsAntipodalOfRank 1 ↑{![0, 0]} → ¬AntipodalRank.IsAffineDependence {![0, 0]} fun (x : Fin 2 → ℝ) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.antipodalSizes"
+        ],
+        "name": "AntipodalRank.four_mem_antipodalSizes",
+        "statement": "4 ∈ AntipodalRank.antipodalSizes 2 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.simplexVertices"
+        ],
+        "name": "AntipodalRank.convexHull_simplexVertices",
+        "statement": "∀ (k : ℕ), (convexHull ℝ) (AntipodalRank.simplexVertices k) = stdSimplex ℝ (Fin (k + 1))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.witness_isAntipodalOfRank_mono",
+        "statement": "∃ (d : ℕ) (k : ℕ) (S : Set (Fin d → ℝ)) (T : Set (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k S) (_ : T ⊆ S) (Q : Finset (Fin d → ℝ)) (_ : ↑Q ⊆ T) (_ : Q.card = k + 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.isAntipodalOfRank_one_of_separating",
+        "statement": "∀ {d : ℕ} {S : Set (Fin d → ℝ)}, (∀ p ∈ S, ∀ q ∈ S, p ≠ q → ∃ (g : (Fin d → ℝ) →ᵃ[ℝ] ℝ), g p = 0 ∧ g q = 1 ∧ ∀ x ∈ S, g x ∈ Set.Icc 0 1) → AntipodalRank.IsAntipodalOfRank 1 S"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank",
+          "AntipodalRank.IsAffineDependence"
+        ],
+        "name": "AntipodalRank.witness_exists_abs_eq_of_isAffineDependence",
+        "statement": "∃ (d : ℕ) (k : ℕ) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (α : (Fin d → ℝ) → ℝ) (_ : AntipodalRank.IsAffineDependence S α) (_ : {v ∈ S | 0 < α v}.card = k + 1) (_ : {v ∈ S | α v < 0}.card = k + 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.exists_isAntipodalOfRank_one_card_five",
+        "statement": "∃ (S : Finset (Fin 5 → ℝ)), AntipodalRank.IsAntipodalOfRank 1 ↑S ∧ S.card = 2 * 1 + 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.IsAntipodalOfRank"
+        ],
+        "name": "AntipodalRank.witness_card_le_of_isAntipodalOfRank",
+        "statement": "∃ (k : ℕ) (_ : 1 ≤ k) (S : Finset (Fin (2 * k) → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.simplexVertices"
+        ],
+        "name": "AntipodalRank.simplexVertices_subset_stdSimplex",
+        "statement": "∀ (k : ℕ), AntipodalRank.simplexVertices k ⊆ stdSimplex ℝ (Fin (k + 1))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AntipodalRank.simplexVertices"
+        ],
+        "name": "AntipodalRank.ncard_simplexVertices",
+        "statement": "∀ (k : ℕ), (AntipodalRank.simplexVertices k).ncard = k + 1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "AntipodalRank.convexHull_simplexVertices",
+        "AntipodalRank.exists_cross_card_four_and_dependence",
+        "AntipodalRank.exists_isAntipodalOfRank_one_card_five",
+        "AntipodalRank.four_mem_antipodalSizes",
+        "AntipodalRank.isAntipodalOfRank_of_card_le",
+        "AntipodalRank.isAntipodalOfRank_one_cross",
+        "AntipodalRank.isAntipodalOfRank_one_of_separating",
+        "AntipodalRank.ncard_simplexVertices",
+        "AntipodalRank.simplexVertices_subset_stdSimplex"
+      ],
+      "negative": [
+        "AntipodalRank.not_isAffineDependence_singleton_one",
+        "AntipodalRank.not_isAntipodalOfRank_one_collinear",
+        "AntipodalRank.two_notMem_antipodalSizes_zero",
+        "AntipodalRank.zero_notMem_simplexVertices"
+      ]
+    }
+  },
+  "target": "AntipodalRank",
+  "sanity_file": "AntipodalRank/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "573390223a5c7540d2203b2a968f27af71921a7cf64f89c3e9461caef4f85a2c",
+  "per_file_sha256": {
+    "AntipodalRank.lean": "7d835d899f4c8907c13981663e2758598a50ed55b364c8b30c4e537d0f86af6d",
+    "AntipodalRank/Defs.lean": "72b7ab55934725f01c6204999c1ce8ea8167d167872edaa542c5b33477e59586",
+    "AntipodalRank/LowerBound.lean": "8f45772d33038d2beeec43b0f0e46f06033764af80bfd3cf4ea00078253e9c69",
+    "AntipodalRank/Main.lean": "ffc315d856312ca33aaaf15af07ae5b90d90f9076d8edf8be4290bf570533204",
+    "AntipodalRank/Sanity.lean": "ddc37d36b0edf05ae375910283dd3147a39964d8d9ab70072e5a93770ccb5733",
+    "AntipodalRank/UpperBound.lean": "0aa1a5b296167f8246b851e28c91ad843cb121eb4b1c02abe2a03f7381fc3abc",
+    "AntipodalRank/Verify.lean": "a994a90ad4b7f7214af711d2583a0a5733200df7427c4c305ac499bdc34419a3"
+  },
+  "inputs_sha256": {
+    "AntipodalRank/Verify.lean": "a994a90ad4b7f7214af711d2583a0a5733200df7427c4c305ac499bdc34419a3",
+    "AntipodalRank.lean": "7d835d899f4c8907c13981663e2758598a50ed55b364c8b30c4e537d0f86af6d",
+    "AntipodalRank/Defs.lean": "72b7ab55934725f01c6204999c1ce8ea8167d167872edaa542c5b33477e59586",
+    "AntipodalRank/LowerBound.lean": "8f45772d33038d2beeec43b0f0e46f06033764af80bfd3cf4ea00078253e9c69",
+    "AntipodalRank/Main.lean": "ffc315d856312ca33aaaf15af07ae5b90d90f9076d8edf8be4290bf570533204",
+    "AntipodalRank/UpperBound.lean": "0aa1a5b296167f8246b851e28c91ad843cb121eb4b1c02abe2a03f7381fc3abc",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "2744994b9e17848867c091f1254e58a7e5c59595979af1b3ec13bfcc4f10767e"
+  },
+  "per_file_code_signatures": {
+    "AntipodalRank.lean": {
+      "code_sha256": "38c31050647c142efa57a5000c464e863f421f74c6a59d5b5c4d697003608210",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Defs.lean": {
+      "code_sha256": "7667013828fd9ac613ee41b09bf7020d796e28f65b209dfdd4e5778cb84e212a",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/LowerBound.lean": {
+      "code_sha256": "c2f837fc26c49195044e166d9ae30bb7729aac656ca8103a32341ec04fecaf69",
+      "code_lines": 335,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Main.lean": {
+      "code_sha256": "bd7dc5353eeede2805f1cb5d9c7611c35508dd2087e156f4338ecf62404cd56b",
+      "code_lines": 38,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Sanity.lean": {
+      "code_sha256": "3f75564f5f3322639e3af293d593340f61fe6134c972120a4a0609a774e9213c",
+      "code_lines": 317,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/UpperBound.lean": {
+      "code_sha256": "cbed4daecc26799cea366105852174d602975ac3287809bc819396e8cf50893f",
+      "code_lines": 493,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Verify.lean": {
+      "code_sha256": "91cb3aa33bdb4e45a9385e083a86efbb66e9a99a428c14ff191bafe0370dec06",
+      "code_lines": 11,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "2744994b9e17848867c091f1254e58a7e5c59595979af1b3ec13bfcc4f10767e",
+    "lakefile.toml": "53dc3235f8cc4c146c1439d1c74696b98fc7ae60c941cc0ec2e0514952b0d1be"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "theorems": [
+      "AntipodalRank.witness_exists_finset_eq_and_card_le",
+      "AntipodalRank.witness_isGreatest_antipodalSizes",
+      "AntipodalRank.not_isAntipodalOfRank_one_collinear",
+      "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq",
+      "AntipodalRank.exists_cross_card_four_and_dependence",
+      "AntipodalRank.witness_card_pos_and_card_neg_of_isAffineDependence",
+      "AntipodalRank.two_notMem_antipodalSizes_zero",
+      "AntipodalRank.witness_two_mul_add_one_le_finrank_vectorSpan",
+      "AntipodalRank.zero_notMem_simplexVertices",
+      "AntipodalRank.isAntipodalOfRank_one_cross",
+      "AntipodalRank.isAntipodalOfRank_of_card_le",
+      "AntipodalRank.not_isAffineDependence_singleton_one",
+      "AntipodalRank.four_mem_antipodalSizes",
+      "AntipodalRank.convexHull_simplexVertices",
+      "AntipodalRank.witness_isAntipodalOfRank_mono",
+      "AntipodalRank.isAntipodalOfRank_one_of_separating",
+      "AntipodalRank.witness_exists_abs_eq_of_isAffineDependence",
+      "AntipodalRank.exists_isAntipodalOfRank_one_card_five",
+      "AntipodalRank.witness_card_le_of_isAntipodalOfRank",
+      "AntipodalRank.simplexVertices_subset_stdSimplex",
+      "AntipodalRank.ncard_simplexVertices"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 9,
+    "negative_tests": 4,
+    "errors": []
+  },
+  "omitted_internal_source_files": 1,
+  "reader_copy_rewrites": {
+    "AntipodalRank/Sanity.lean": {
+      "source_sha256": "2a0ba2c731a95219735c7fe6ff420bd2275f2ec7cdc8c2be266a8d9126f8bb6b",
+      "reader_sha256": "ddc37d36b0edf05ae375910283dd3147a39964d8d9ab70072e5a93770ccb5733",
+      "reason": "spec-import-rewrite"
+    }
+  }
+}

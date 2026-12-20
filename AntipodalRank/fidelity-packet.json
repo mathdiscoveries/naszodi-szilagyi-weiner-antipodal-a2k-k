@@ -1,0 +1,86 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "AntipodalRank.IsAffineDependence",
+      "type": "{d : ℕ} → Finset (Fin d → ℝ) → ((Fin d → ℝ) → ℝ) → Prop",
+      "value": "fun {d : ℕ} (S : Finset (Fin d → ℝ)) (α : (Fin d → ℝ) → ℝ) => ∑ v ∈ S, α v = 0 ∧ ∑ v ∈ S, α v • v = 0"
+    },
+    {
+      "kind": "def",
+      "name": "AntipodalRank.IsAntipodalOfRank",
+      "type": "{d : ℕ} → ℕ → Set (Fin d → ℝ) → Prop",
+      "value": "fun {d : ℕ} (k : ℕ) (S : Set (Fin d → ℝ)) =>\n  ∀ (Q : Finset (Fin d → ℝ)),\n    ↑Q ⊆ S →\n      Q.card = k + 1 →\n        ∃ (f : (Fin d → ℝ) →ᵃ[ℝ] Fin (k + 1) → ℝ),\n          Set.MapsTo (⇑f) ((convexHull ℝ) S) (stdSimplex ℝ (Fin (k + 1))) ∧\n            Set.BijOn (⇑f) (↑Q) (AntipodalRank.simplexVertices k)",
+      "value_typed": "fun {d : ℕ} (k : ℕ) (S : Set (Fin d → ℝ)) =>\n  ∀ (Q : Finset (Fin d → ℝ)),\n    (↑Q : Set (Fin d → ℝ)) ⊆ S →\n      Q.card = k + 1 →\n        ∃ (f : (Fin d → ℝ) →ᵃ[ℝ] Fin (k + 1) → ℝ),\n          Set.MapsTo (⇑f : (Fin d → ℝ) → Fin (k + 1) → ℝ) ((convexHull ℝ : Set (Fin d → ℝ) → Set (Fin d → ℝ)) S)\n              (stdSimplex ℝ (Fin (k + 1))) ∧\n            Set.BijOn (⇑f : (Fin d → ℝ) → Fin (k + 1) → ℝ) (↑Q : Set (Fin d → ℝ)) (AntipodalRank.simplexVertices k)"
+    },
+    {
+      "kind": "def",
+      "name": "AntipodalRank.antipodalSizes",
+      "type": "ℕ → ℕ → Set ℕ",
+      "value": "fun (d k : ℕ) => {n : ℕ | ∃ (S : Finset (Fin d → ℝ)), AntipodalRank.IsAntipodalOfRank k ↑S ∧ S.card = n}",
+      "value_typed": "fun (d k : ℕ) =>\n  {n : ℕ | ∃ (S : Finset (Fin d → ℝ)), AntipodalRank.IsAntipodalOfRank k (↑S : Set (Fin d → ℝ)) ∧ S.card = n}"
+    },
+    {
+      "kind": "def",
+      "name": "AntipodalRank.simplexVertices",
+      "type": "(k : ℕ) → Set (Fin (k + 1) → ℝ)",
+      "value": "fun (k : ℕ) => Set.range fun (i : Fin (k + 1)) => Pi.single i 1"
+    }
+  ],
+  "footguns": [],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "theorems": [
+    {
+      "name": "AntipodalRank.card_le_of_isAntipodalOfRank",
+      "statement": "∀ (k : ℕ), 1 ≤ k → ∀ (S : Finset (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k ↑S → S.card ≤ 2 * k + 2",
+      "statement_sha256": "05f78fe66b43d85cd86d3c72a51a64b29121e8ca293bf42ff6992da06481dd0b",
+      "statement_typed": "∀ (k : ℕ), 1 ≤ k → ∀ (S : Finset (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k (↑S : Set (Fin (2 * k) → ℝ)) → S.card ≤ 2 * k + 2"
+    },
+    {
+      "name": "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence",
+      "statement": "∀ {d k : ℕ} {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k ↑S → k + 1 ≤ S.card → ∀ {α : (Fin d → ℝ) → ℝ}, AntipodalRank.IsAffineDependence S α → (∃ v ∈ S, α v ≠ 0) → k + 1 ≤ {v ∈ S | 0 < α v}.card ∧ k + 1 ≤ {v ∈ S | α v < 0}.card",
+      "statement_sha256": "e2b8ab2c34fbe2d1e250c02cff3d9140814d732cd72a2de83adf0dabfc206468",
+      "statement_typed": "∀ {d k : ℕ} {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k (↑S : Set (Fin d → ℝ)) → k + 1 ≤ S.card → ∀ {α : (Fin d → ℝ) → ℝ}, AntipodalRank.IsAffineDependence S α → (∃ v ∈ S, α v ≠ 0) → k + 1 ≤ {v ∈ S | 0 < α v}.card ∧ k + 1 ≤ {v ∈ S | α v < 0}.card"
+    },
+    {
+      "name": "AntipodalRank.exists_abs_eq_of_isAffineDependence",
+      "statement": "∀ {d k : ℕ} {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k ↑S → ∀ {α : (Fin d → ℝ) → ℝ}, AntipodalRank.IsAffineDependence S α → {v ∈ S | 0 < α v}.card = k + 1 → {v ∈ S | α v < 0}.card = k + 1 → ∃ (c : ℝ), 0 < c ∧ ∀ v ∈ S, α v = c ∨ α v = -c ∨ α v = 0",
+      "statement_sha256": "f66620b8b30b9ecb22e45f85257262c123bec04e1827176b687dccd68fc4a4c6",
+      "statement_typed": "∀ {d k : ℕ} {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k (↑S : Set (Fin d → ℝ)) → ∀ {α : (Fin d → ℝ) → ℝ}, AntipodalRank.IsAffineDependence S α → {v ∈ S | 0 < α v}.card = k + 1 → {v ∈ S | α v < 0}.card = k + 1 → ∃ (c : ℝ), 0 < c ∧ ∀ v ∈ S, α v = c ∨ α v = -c ∨ α v = 0"
+    },
+    {
+      "name": "AntipodalRank.exists_finset_eq_and_card_le",
+      "statement": "∀ (k : ℕ), 1 ≤ k → ∀ (S : Set (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k S → ∃ (T : Finset (Fin (2 * k) → ℝ)), ↑T = S ∧ T.card ≤ 2 * k + 2",
+      "statement_sha256": "c3443791065da9f149f2c19d05d6f9b86bff5665313f140b84970c04202e8f54",
+      "statement_typed": "∀ (k : ℕ), 1 ≤ k → ∀ (S : Set (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k S → ∃ (T : Finset (Fin (2 * k) → ℝ)), (↑T : Set (Fin (2 * k) → ℝ)) = S ∧ T.card ≤ 2 * k + 2"
+    },
+    {
+      "name": "AntipodalRank.exists_isAntipodalOfRank_card_eq",
+      "statement": "∀ (k : ℕ), 1 ≤ k → ∃ (S : Finset (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k ↑S ∧ S.card = 2 * k + 2",
+      "statement_sha256": "e0a28d353d5d8538ad3d115f17e28e8fbadeeb581df43ca599d1796e392841de",
+      "statement_typed": "∀ (k : ℕ), 1 ≤ k → ∃ (S : Finset (Fin (2 * k) → ℝ)), AntipodalRank.IsAntipodalOfRank k (↑S : Set (Fin (2 * k) → ℝ)) ∧ S.card = 2 * k + 2"
+    },
+    {
+      "name": "AntipodalRank.isAntipodalOfRank_mono",
+      "statement": "∀ {d k : ℕ} {S T : Set (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k S → T ⊆ S → AntipodalRank.IsAntipodalOfRank k T",
+      "statement_sha256": "eff149480f8656475f3bb5d530f50ed979396bc59fe03ed8c575497c84f6c7c4"
+    },
+    {
+      "name": "AntipodalRank.isGreatest_antipodalSizes",
+      "statement": "∀ (k : ℕ), 1 ≤ k → IsGreatest (AntipodalRank.antipodalSizes (2 * k) k) (2 * k + 2)",
+      "statement_sha256": "e2429ada21369b374fbc66a8902c06ebeae46b9fff2c953cefca7066c64d0055"
+    },
+    {
+      "name": "AntipodalRank.isGreatest_antipodalSizes_four_two",
+      "statement": "IsGreatest (AntipodalRank.antipodalSizes 4 2) 6",
+      "statement_sha256": "3ef1c2e9571e0aa5a7a7ecae29e2a8755d4e6451d21fe6a4082c34f036e3b25e"
+    },
+    {
+      "name": "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan",
+      "statement": "∀ {d k : ℕ}, 1 ≤ k → ∀ {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k ↑S → S.card = 2 * k + 3 → 2 * k + 1 ≤ Module.finrank ℝ ↥(vectorSpan ℝ ↑S)",
+      "statement_sha256": "6a379437f85b82aeb2c20e4c5bcf6e0042cbf04cef366c1b132459e8b9c9b936",
+      "statement_typed": "∀ {d k : ℕ}, 1 ≤ k → ∀ {S : Finset (Fin d → ℝ)}, AntipodalRank.IsAntipodalOfRank k (↑S : Set (Fin d → ℝ)) → S.card = 2 * k + 3 → 2 * k + 1 ≤ Module.finrank ℝ ↥(vectorSpan ℝ (↑S : Set (Fin d → ℝ)))"
+    }
+  ]
+}

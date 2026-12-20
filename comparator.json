@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AntipodalRank.exists_isAntipodalOfRank_card_eq",
+    "AntipodalRank.card_le_of_isAntipodalOfRank",
+    "AntipodalRank.exists_finset_eq_and_card_le",
+    "AntipodalRank.isGreatest_antipodalSizes",
+    "AntipodalRank.isGreatest_antipodalSizes_four_two"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

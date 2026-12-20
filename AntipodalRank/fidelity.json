@@ -1,0 +1,153 @@
+{
+  "target": "AntipodalRank",
+  "sources_sha256": "573390223a5c7540d2203b2a968f27af71921a7cf64f89c3e9461caef4f85a2c",
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [],
+  "open_problems": [],
+  "footgun_signoffs": [],
+  "claims": [
+    {
+      "id": "M1",
+      "informal_statement": "For every integer `k >= 1` there is a set of exactly `2k + 2` points in `R^{2k}` that is antipodal of rank `k`.",
+      "lean_theorem": "AntipodalRank.exists_isAntipodalOfRank_card_eq",
+      "lean_statement_sha256": "e0a28d353d5d8538ad3d115f17e28e8fbadeeb581df43ca599d1796e392841de",
+      "is_main": true,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq"
+    },
+    {
+      "id": "M2",
+      "informal_statement": "For every integer `k >= 1`, every finite set in `R^{2k}` that is antipodal of rank `k` has at most `2k + 2` points.",
+      "lean_theorem": "AntipodalRank.card_le_of_isAntipodalOfRank",
+      "lean_statement_sha256": "05f78fe66b43d85cd86d3c72a51a64b29121e8ca293bf42ff6992da06481dd0b",
+      "is_main": true,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_card_le_of_isAntipodalOfRank"
+    },
+    {
+      "id": "M2'",
+      "informal_statement": "For every integer `k >= 1`, every set in `R^{2k}` that is antipodal of rank `k`, not assumed finite, is finite and has at most `2k + 2` points.",
+      "lean_theorem": "AntipodalRank.exists_finset_eq_and_card_le",
+      "lean_statement_sha256": "c3443791065da9f149f2c19d05d6f9b86bff5665313f140b84970c04202e8f54",
+      "is_main": true,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_exists_finset_eq_and_card_le"
+    },
+    {
+      "id": "M3",
+      "informal_statement": "For every integer `k >= 1`, the maximum cardinality of a set in `R^{2k}` that is antipodal of rank `k` is `2k + 2`; that is, `A(2k, k) = 2k + 2`.",
+      "lean_theorem": "AntipodalRank.isGreatest_antipodalSizes",
+      "lean_statement_sha256": "e2429ada21369b374fbc66a8902c06ebeae46b9fff2c953cefca7066c64d0055",
+      "is_main": true,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq"
+    },
+    {
+      "id": "M4",
+      "informal_statement": "The maximum cardinality of a set in `R^4` that is antipodal of rank `2` is `6`; that is, `A(4, 2) = 6`.",
+      "lean_theorem": "AntipodalRank.isGreatest_antipodalSizes_four_two",
+      "lean_statement_sha256": "3ef1c2e9571e0aa5a7a7ecae29e2a8755d4e6451d21fe6a4082c34f036e3b25e",
+      "is_main": true,
+      "fidelity": "exact",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "id": "S1",
+      "informal_statement": "If a set `S subset R^d` is antipodal of rank `k` and `T` is a subset of `S`, then `T` is antipodal of rank `k`.",
+      "lean_theorem": "AntipodalRank.isAntipodalOfRank_mono",
+      "lean_statement_sha256": "eff149480f8656475f3bb5d530f50ed979396bc59fe03ed8c575497c84f6c7c4",
+      "is_main": false,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_isAntipodalOfRank_mono"
+    },
+    {
+      "id": "S2",
+      "informal_statement": "Let `S subset R^d` be a finite set that is antipodal of rank `k` and has at least `k + 1` points. Let `(a_v)` be an affine dependence of `S` with `a_v != 0` for some `v in S`. Then `a_v > 0` for at least `k + 1` points of `S`, and `a_v < 0` for at least `k + 1` points of `S`.",
+      "lean_theorem": "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence",
+      "lean_statement_sha256": "e2b8ab2c34fbe2d1e250c02cff3d9140814d732cd72a2de83adf0dabfc206468",
+      "is_main": false,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_card_pos_and_card_neg_of_isAffineDependence"
+    },
+    {
+      "id": "S3",
+      "informal_statement": "Let `S subset R^d` be a finite set that is antipodal of rank `k`. Let `(a_v)` be an affine dependence of `S` with `a_v > 0` for exactly `k + 1` points and `a_v < 0` for exactly `k + 1` points. Then there is a number `c > 0` such that every `a_v` is `c`, `-c` or `0`.",
+      "lean_theorem": "AntipodalRank.exists_abs_eq_of_isAffineDependence",
+      "lean_statement_sha256": "f66620b8b30b9ecb22e45f85257262c123bec04e1827176b687dccd68fc4a4c6",
+      "is_main": false,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_exists_abs_eq_of_isAffineDependence"
+    },
+    {
+      "id": "S4",
+      "informal_statement": "For every integer `k >= 1`, if `S subset R^d` is antipodal of rank `k` and has exactly `2k + 3` points, then the affine span of `S` has dimension at least `2k + 1`.",
+      "lean_theorem": "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan",
+      "lean_statement_sha256": "6a379437f85b82aeb2c20e4c5bcf6e0042cbf04cef366c1b132459e8b9c9b936",
+      "is_main": false,
+      "fidelity": "exact",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AntipodalRank.witness_two_mul_add_one_le_finrank_vectorSpan"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "AntipodalRank.IsAntipodalOfRank",
+      "discipline": "pure-math",
+      "fidelity": "exact",
+      "canonical_reference": "Non-strict higher-rank antipodality for arbitrary subsets of real coordinate space.",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "A separate real affine map for each test subset takes its points bijectively to the vertices. Hull maps extend by preserving affine relations, then extending a basis. Other points may share vertex images. Only non-strict rank-k antipodality is considered."
+    },
+    {
+      "decl": "AntipodalRank.simplexVertices",
+      "discipline": "pure-math",
+      "fidelity": "exact",
+      "canonical_reference": "Vertices of the standard real k-simplex.",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "The range of the coordinate unit vectors gives exactly k+1 distinct points with the standard simplex as their convex hull."
+    },
+    {
+      "decl": "AntipodalRank.IsAffineDependence",
+      "discipline": "pure-math",
+      "fidelity": "exact",
+      "canonical_reference": "Real affine dependence on a finite point set.",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Both sums vanish. Only values on the finite set matter, and a family there extends by zero. Nontriviality is separately imposed where needed. The two sums range over a finite set."
+    },
+    {
+      "decl": "AntipodalRank.antipodalSizes",
+      "discipline": "pure-math",
+      "fidelity": "exact",
+      "canonical_reference": "Realizable finite cardinalities of rank-k antipodal sets in real dimension d.",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Each size has a finite witness. IsGreatest asserts attainment as well as the bound. The arbitrary-set theorem covers all competitors for the maxima in question. Only finite cardinalities enter this set."
+    }
+  ],
+  "scope": {
+    "summary": "For non-strict rank-k antipodality in real dimension 2k, the maximum is 2k+2 for every integer k ≥ 1, including 6 at rank 2 in dimension 4. All 5 of 5 compared main statements and 4 of 4 supporting statements match their mathematical claims. The challenge exposes three of the four definitions and the five main statements. The solution imports the proved library.",
+    "disclosures": [
+      "Only the non-strict notion is covered. Other points may map to vertices. Strict and Erdős variants and the dimension 3k question for k ≥ 2 are outside scope.",
+      "An affine map on the convex hull extends to the ambient real space. Only its values on the hull must lie in the simplex. Sets of size at most k qualify vacuously.",
+      "The maximum is expressed as a greatest element of the finite attainable sizes. A separate theorem gives finiteness and the same upper bound for arbitrary sets.",
+      "The nine supplied axiom records list only propext, Classical.choice and Quot.sound. This automated statement review checked the definitions, theorem types and recorded evidence without a fresh kernel build or comparator run.",
+      "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    ]
+  },
+  "shipped_source_files": 7,
+  "omitted_internal_source_files": 1
+}

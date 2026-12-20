@@ -1,0 +1,78 @@
+{
+  "title": "Antipodal Sets of Rank k in Dimension 2k (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization proving that for every integer k >= 1, the maximum cardinality A(2k, k) of a non-strict (Klee-type) rank-k antipodal set in R^(2k) is exactly 2k + 2, and in particular A(4, 2) = 6 (settling a case left open by Naszodi, Szilagyi, and Weiner, Mathematika 71(4) 2025, e70046, p. 4; arXiv:2307.16857v3, p. 3). Proves all 5 main theorems designated for comparison and 4 supporting theorems unconditionally with zero sorry in the proved library, zero native_decide, and standard axioms only. Covers the non-strict notion only (strict and Erdős variants are outside scope); A(3k, k) for k >= 2 remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "apache-2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1112/mtk.70046",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2307.16857",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/BF01193107",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF02759795",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-1-4613-0019-9",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0195-6698(88)80048-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1088/1751-8121/acfeb7",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/1.9781611976465.3",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/TIT.2022.3167608",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1142/S0129055X2450051X",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formalization",
+    "antipodal sets",
+    "higher rank antipodality",
+    "discrete geometry",
+    "convex geometry"
+  ]
+}

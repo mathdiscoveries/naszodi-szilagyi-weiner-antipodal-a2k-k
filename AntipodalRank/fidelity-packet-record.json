@@ -1,0 +1,41 @@
+{
+  "inputs_sha256": {
+    "AntipodalRank/Spec.lean": "ed2af6e9dd7af4fb108f9e8344ff31b4e8a56c5ab1c99cd68e27b28bdd956061",
+    "lake-manifest.json": "2744994b9e17848867c091f1254e58a7e5c59595979af1b3ec13bfcc4f10767e",
+    "lakefile.toml": "53dc3235f8cc4c146c1439d1c74696b98fc7ae60c941cc0ec2e0514952b0d1be",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "3e7baa3d419146b1e525b2d5af8b802fc4583fc85e899657adf944a7bbc6eb3f",
+  "rec": {
+    "footguns": [],
+    "nonvacuity": {
+      "AntipodalRank.card_le_of_isAntipodalOfRank": "∃ (k : ℕ) (_ : 1 ≤ k) (S : Finset (Fin (2 * k) → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S), True",
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": "∃ (d : ℕ) (k : ℕ) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (_ : k + 1 ≤ S.card) (α : (Fin d → ℝ) → ℝ) (_ : AntipodalRank.IsAffineDependence S α) (_ : ∃ v ∈ S, α v ≠ 0), True",
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": "∃ (d : ℕ) (k : ℕ) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (α : (Fin d → ℝ) → ℝ) (_ : AntipodalRank.IsAffineDependence S α) (_ : {v ∈ S | 0 < α v}.card = k + 1) (_ : {v ∈ S | α v < 0}.card = k + 1), True",
+      "AntipodalRank.exists_finset_eq_and_card_le": "∃ (k : ℕ) (_ : 1 ≤ k) (S : Set (Fin (2 * k) → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k S), True",
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": "∃ (k : ℕ) (_ : 1 ≤ k), True",
+      "AntipodalRank.isAntipodalOfRank_mono": "∃ (d : ℕ) (k : ℕ) (S : Set (Fin d → ℝ)) (T : Set (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k S) (_ : T ⊆ S) (Q : Finset (Fin d → ℝ)) (_ : ↑Q ⊆ T) (_ : Q.card = k + 1), True",
+      "AntipodalRank.isGreatest_antipodalSizes": "∃ (k : ℕ) (_ : 1 ≤ k), True",
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": "True",
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": "∃ (d : ℕ) (k : ℕ) (_ : 1 ≤ k) (S : Finset (Fin d → ℝ)) (_ : AntipodalRank.IsAntipodalOfRank k ↑S) (_ : S.card = 2 * k + 3), True"
+    },
+    "spec_module": "AntipodalRank.Spec",
+    "statement_sha256": {
+      "AntipodalRank.card_le_of_isAntipodalOfRank": "05f78fe66b43d85cd86d3c72a51a64b29121e8ca293bf42ff6992da06481dd0b",
+      "AntipodalRank.card_pos_and_card_neg_of_isAffineDependence": "e2b8ab2c34fbe2d1e250c02cff3d9140814d732cd72a2de83adf0dabfc206468",
+      "AntipodalRank.exists_abs_eq_of_isAffineDependence": "f66620b8b30b9ecb22e45f85257262c123bec04e1827176b687dccd68fc4a4c6",
+      "AntipodalRank.exists_finset_eq_and_card_le": "c3443791065da9f149f2c19d05d6f9b86bff5665313f140b84970c04202e8f54",
+      "AntipodalRank.exists_isAntipodalOfRank_card_eq": "e0a28d353d5d8538ad3d115f17e28e8fbadeeb581df43ca599d1796e392841de",
+      "AntipodalRank.isAntipodalOfRank_mono": "eff149480f8656475f3bb5d530f50ed979396bc59fe03ed8c575497c84f6c7c4",
+      "AntipodalRank.isGreatest_antipodalSizes": "e2429ada21369b374fbc66a8902c06ebeae46b9fff2c953cefca7066c64d0055",
+      "AntipodalRank.isGreatest_antipodalSizes_four_two": "3ef1c2e9571e0aa5a7a7ecae29e2a8755d4e6451d21fe6a4082c34f036e3b25e",
+      "AntipodalRank.two_mul_add_one_le_finrank_vectorSpan": "6a379437f85b82aeb2c20e4c5bcf6e0042cbf04cef366c1b132459e8b9c9b936"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "AntipodalRank/Spec.lean",
+  "status": "PASS",
+  "target": "AntipodalRank"
+}
