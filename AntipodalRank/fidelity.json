@@ -1,6 +1,6 @@
 {
   "target": "AntipodalRank",
-  "sources_sha256": "573390223a5c7540d2203b2a968f27af71921a7cf64f89c3e9461caef4f85a2c",
+  "sources_sha256": "29cdbb35839010396628fe29d93555f05a682ab05691c0838a4490d3ed5bab9b",
   "schema_version": 2,
   "discipline": "pure-math",
   "verdict": "PASS",

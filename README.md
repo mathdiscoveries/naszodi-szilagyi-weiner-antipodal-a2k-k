@@ -24,7 +24,8 @@ sets, Erdős-type antipodal sets, and `A(3k, k)` for `k >= 2` are outside scope 
 - `AntipodalRank/LowerBound.lean`: explicit free-sum-of-simplices construction proving M1
   (`exists_isAntipodalOfRank_card_eq`, size `2k + 2` in `R^(2k)` for `k >= 1`).
 - `AntipodalRank/UpperBound.lean`: self-contained proofs of monotonicity (S1), affine-dependence
-  support bounds (S2), equal-magnitude rigidity at exact support `k + 1` (S3), and the
+  support bounds (S2), equal-magnitude rigidity when an affine dependence has exactly `k + 1`
+  positive and `k + 1` negative entries (total support `2k + 2`) (S3), and the
   `2k + 1` affine-dimension lower bound for `(2k + 3)`-point rank-`k` antipodal sets (S4).
 - `AntipodalRank/Main.lean`: finite and arbitrary-set upper bounds (M2, M2'), exact maximum
   `A(2k, k) = 2k + 2` (M3), and `A(4, 2) = 6` (M4).

@@ -17,7 +17,8 @@ set_option autoImplicit false
 # Upper bound supporting theorems (S1–S4)
 
 Self-contained proofs of monotonicity (S1), support-size bounds for affine dependences (S2),
-equal-magnitude rigidity at exact support `k + 1` (S3), and the affine dimension lower bound
+equal-magnitude rigidity for affine dependences with exactly `k + 1` positive and `k + 1`
+negative entries (total support `2k + 2`) (S3), and the affine dimension lower bound
 `2k + 1` for `(2k + 3)`-point rank-`k` antipodal sets (S4).
 -/
 

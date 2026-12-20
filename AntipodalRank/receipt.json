@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "AntipodalRank/Verify.lean",
-  "declarations_verified": 9,
-  "axioms_stdout_sha256": "84c78d2e237ad17ef4af48693bcf1576e25514390fba0c76696b544c718c5309",
+  "print_axioms_statements": 9,
   "kernel_bound": true,
   "spec_footguns": [],
   "fidelity": {
@@ -22,6 +21,345 @@
     },
     "errors": []
   },
+  "target": "AntipodalRank",
+  "sanity_file": "AntipodalRank/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "29cdbb35839010396628fe29d93555f05a682ab05691c0838a4490d3ed5bab9b",
+  "per_file_sha256": {
+    "AntipodalRank.lean": "7d835d899f4c8907c13981663e2758598a50ed55b364c8b30c4e537d0f86af6d",
+    "AntipodalRank/Defs.lean": "72b7ab55934725f01c6204999c1ce8ea8167d167872edaa542c5b33477e59586",
+    "AntipodalRank/LowerBound.lean": "8f45772d33038d2beeec43b0f0e46f06033764af80bfd3cf4ea00078253e9c69",
+    "AntipodalRank/Main.lean": "ffc315d856312ca33aaaf15af07ae5b90d90f9076d8edf8be4290bf570533204",
+    "AntipodalRank/Sanity.lean": "ddc37d36b0edf05ae375910283dd3147a39964d8d9ab70072e5a93770ccb5733",
+    "AntipodalRank/UpperBound.lean": "029e1b85ec209f3cec65d683b0f43ef9f556941c47a2686fc60d5b0996ca0d75",
+    "AntipodalRank/Verify.lean": "a994a90ad4b7f7214af711d2583a0a5733200df7427c4c305ac499bdc34419a3"
+  },
+  "inputs_sha256": {
+    "AntipodalRank/Verify.lean": "a994a90ad4b7f7214af711d2583a0a5733200df7427c4c305ac499bdc34419a3",
+    "AntipodalRank.lean": "7d835d899f4c8907c13981663e2758598a50ed55b364c8b30c4e537d0f86af6d",
+    "AntipodalRank/Defs.lean": "72b7ab55934725f01c6204999c1ce8ea8167d167872edaa542c5b33477e59586",
+    "AntipodalRank/LowerBound.lean": "8f45772d33038d2beeec43b0f0e46f06033764af80bfd3cf4ea00078253e9c69",
+    "AntipodalRank/Main.lean": "ffc315d856312ca33aaaf15af07ae5b90d90f9076d8edf8be4290bf570533204",
+    "AntipodalRank/UpperBound.lean": "029e1b85ec209f3cec65d683b0f43ef9f556941c47a2686fc60d5b0996ca0d75",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "2744994b9e17848867c091f1254e58a7e5c59595979af1b3ec13bfcc4f10767e"
+  },
+  "per_file_code_signatures": {
+    "AntipodalRank.lean": {
+      "code_sha256": "38c31050647c142efa57a5000c464e863f421f74c6a59d5b5c4d697003608210",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Defs.lean": {
+      "code_sha256": "7667013828fd9ac613ee41b09bf7020d796e28f65b209dfdd4e5778cb84e212a",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/LowerBound.lean": {
+      "code_sha256": "c2f837fc26c49195044e166d9ae30bb7729aac656ca8103a32341ec04fecaf69",
+      "code_lines": 335,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Main.lean": {
+      "code_sha256": "bd7dc5353eeede2805f1cb5d9c7611c35508dd2087e156f4338ecf62404cd56b",
+      "code_lines": 38,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Sanity.lean": {
+      "code_sha256": "3f75564f5f3322639e3af293d593340f61fe6134c972120a4a0609a774e9213c",
+      "code_lines": 317,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/UpperBound.lean": {
+      "code_sha256": "cbed4daecc26799cea366105852174d602975ac3287809bc819396e8cf50893f",
+      "code_lines": 493,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AntipodalRank/Verify.lean": {
+      "code_sha256": "91cb3aa33bdb4e45a9385e083a86efbb66e9a99a428c14ff191bafe0370dec06",
+      "code_lines": 11,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "2744994b9e17848867c091f1254e58a7e5c59595979af1b3ec13bfcc4f10767e",
+    "lakefile.toml": "53dc3235f8cc4c146c1439d1c74696b98fc7ae60c941cc0ec2e0514952b0d1be"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "theorems": [
+      "AntipodalRank.witness_exists_finset_eq_and_card_le",
+      "AntipodalRank.witness_isGreatest_antipodalSizes",
+      "AntipodalRank.not_isAntipodalOfRank_one_collinear",
+      "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq",
+      "AntipodalRank.exists_cross_card_four_and_dependence",
+      "AntipodalRank.witness_card_pos_and_card_neg_of_isAffineDependence",
+      "AntipodalRank.two_notMem_antipodalSizes_zero",
+      "AntipodalRank.witness_two_mul_add_one_le_finrank_vectorSpan",
+      "AntipodalRank.zero_notMem_simplexVertices",
+      "AntipodalRank.isAntipodalOfRank_one_cross",
+      "AntipodalRank.isAntipodalOfRank_of_card_le",
+      "AntipodalRank.not_isAffineDependence_singleton_one",
+      "AntipodalRank.four_mem_antipodalSizes",
+      "AntipodalRank.convexHull_simplexVertices",
+      "AntipodalRank.witness_isAntipodalOfRank_mono",
+      "AntipodalRank.isAntipodalOfRank_one_of_separating",
+      "AntipodalRank.witness_exists_abs_eq_of_isAffineDependence",
+      "AntipodalRank.exists_isAntipodalOfRank_one_card_five",
+      "AntipodalRank.witness_card_le_of_isAntipodalOfRank",
+      "AntipodalRank.simplexVertices_subset_stdSimplex",
+      "AntipodalRank.ncard_simplexVertices"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 9,
+    "negative_tests": 4,
+    "errors": []
+  },
+  "declarations_verified": 9,
+  "axioms_stdout_sha256": "84c78d2e237ad17ef4af48693bcf1576e25514390fba0c76696b544c718c5309",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -455,343 +793,6 @@
         "AntipodalRank.zero_notMem_simplexVertices"
       ]
     }
-  },
-  "target": "AntipodalRank",
-  "sanity_file": "AntipodalRank/Sanity.lean",
-  "source_files": 7,
-  "sources_sha256": "573390223a5c7540d2203b2a968f27af71921a7cf64f89c3e9461caef4f85a2c",
-  "per_file_sha256": {
-    "AntipodalRank.lean": "7d835d899f4c8907c13981663e2758598a50ed55b364c8b30c4e537d0f86af6d",
-    "AntipodalRank/Defs.lean": "72b7ab55934725f01c6204999c1ce8ea8167d167872edaa542c5b33477e59586",
-    "AntipodalRank/LowerBound.lean": "8f45772d33038d2beeec43b0f0e46f06033764af80bfd3cf4ea00078253e9c69",
-    "AntipodalRank/Main.lean": "ffc315d856312ca33aaaf15af07ae5b90d90f9076d8edf8be4290bf570533204",
-    "AntipodalRank/Sanity.lean": "ddc37d36b0edf05ae375910283dd3147a39964d8d9ab70072e5a93770ccb5733",
-    "AntipodalRank/UpperBound.lean": "0aa1a5b296167f8246b851e28c91ad843cb121eb4b1c02abe2a03f7381fc3abc",
-    "AntipodalRank/Verify.lean": "a994a90ad4b7f7214af711d2583a0a5733200df7427c4c305ac499bdc34419a3"
-  },
-  "inputs_sha256": {
-    "AntipodalRank/Verify.lean": "a994a90ad4b7f7214af711d2583a0a5733200df7427c4c305ac499bdc34419a3",
-    "AntipodalRank.lean": "7d835d899f4c8907c13981663e2758598a50ed55b364c8b30c4e537d0f86af6d",
-    "AntipodalRank/Defs.lean": "72b7ab55934725f01c6204999c1ce8ea8167d167872edaa542c5b33477e59586",
-    "AntipodalRank/LowerBound.lean": "8f45772d33038d2beeec43b0f0e46f06033764af80bfd3cf4ea00078253e9c69",
-    "AntipodalRank/Main.lean": "ffc315d856312ca33aaaf15af07ae5b90d90f9076d8edf8be4290bf570533204",
-    "AntipodalRank/UpperBound.lean": "0aa1a5b296167f8246b851e28c91ad843cb121eb4b1c02abe2a03f7381fc3abc",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "2744994b9e17848867c091f1254e58a7e5c59595979af1b3ec13bfcc4f10767e"
-  },
-  "per_file_code_signatures": {
-    "AntipodalRank.lean": {
-      "code_sha256": "38c31050647c142efa57a5000c464e863f421f74c6a59d5b5c4d697003608210",
-      "code_lines": 5,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AntipodalRank/Defs.lean": {
-      "code_sha256": "7667013828fd9ac613ee41b09bf7020d796e28f65b209dfdd4e5778cb84e212a",
-      "code_lines": 21,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AntipodalRank/LowerBound.lean": {
-      "code_sha256": "c2f837fc26c49195044e166d9ae30bb7729aac656ca8103a32341ec04fecaf69",
-      "code_lines": 335,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          175,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AntipodalRank/Main.lean": {
-      "code_sha256": "bd7dc5353eeede2805f1cb5d9c7611c35508dd2087e156f4338ecf62404cd56b",
-      "code_lines": 38,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AntipodalRank/Sanity.lean": {
-      "code_sha256": "3f75564f5f3322639e3af293d593340f61fe6134c972120a4a0609a774e9213c",
-      "code_lines": 317,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "mod_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ],
-        [
-          186,
-          false,
-          "decl_doc"
-        ],
-        [
-          217,
-          false,
-          "mod_doc"
-        ],
-        [
-          217,
-          false,
-          "decl_doc"
-        ],
-        [
-          250,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ],
-        [
-          261,
-          false,
-          "decl_doc"
-        ],
-        [
-          267,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AntipodalRank/UpperBound.lean": {
-      "code_sha256": "cbed4daecc26799cea366105852174d602975ac3287809bc819396e8cf50893f",
-      "code_lines": 493,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          198,
-          false,
-          "decl_doc"
-        ],
-        [
-          263,
-          false,
-          "decl_doc"
-        ],
-        [
-          295,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AntipodalRank/Verify.lean": {
-      "code_sha256": "91cb3aa33bdb4e45a9385e083a86efbb66e9a99a428c14ff191bafe0370dec06",
-      "code_lines": 11,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "2744994b9e17848867c091f1254e58a7e5c59595979af1b3ec13bfcc4f10767e",
-    "lakefile.toml": "53dc3235f8cc4c146c1439d1c74696b98fc7ae60c941cc0ec2e0514952b0d1be"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "theorems": [
-      "AntipodalRank.witness_exists_finset_eq_and_card_le",
-      "AntipodalRank.witness_isGreatest_antipodalSizes",
-      "AntipodalRank.not_isAntipodalOfRank_one_collinear",
-      "AntipodalRank.witness_exists_isAntipodalOfRank_card_eq",
-      "AntipodalRank.exists_cross_card_four_and_dependence",
-      "AntipodalRank.witness_card_pos_and_card_neg_of_isAffineDependence",
-      "AntipodalRank.two_notMem_antipodalSizes_zero",
-      "AntipodalRank.witness_two_mul_add_one_le_finrank_vectorSpan",
-      "AntipodalRank.zero_notMem_simplexVertices",
-      "AntipodalRank.isAntipodalOfRank_one_cross",
-      "AntipodalRank.isAntipodalOfRank_of_card_le",
-      "AntipodalRank.not_isAffineDependence_singleton_one",
-      "AntipodalRank.four_mem_antipodalSizes",
-      "AntipodalRank.convexHull_simplexVertices",
-      "AntipodalRank.witness_isAntipodalOfRank_mono",
-      "AntipodalRank.isAntipodalOfRank_one_of_separating",
-      "AntipodalRank.witness_exists_abs_eq_of_isAffineDependence",
-      "AntipodalRank.exists_isAntipodalOfRank_one_card_five",
-      "AntipodalRank.witness_card_le_of_isAntipodalOfRank",
-      "AntipodalRank.simplexVertices_subset_stdSimplex",
-      "AntipodalRank.ncard_simplexVertices"
-    ],
-    "nonvacuous_witnesses": 8,
-    "positive_tests": 9,
-    "negative_tests": 4,
-    "errors": []
   },
   "omitted_internal_source_files": 1,
   "reader_copy_rewrites": {
