@@ -11,6 +11,11 @@
   "license": "apache-2.0",
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25463675",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k",
       "relation": "isSupplementTo",
       "scheme": "url"

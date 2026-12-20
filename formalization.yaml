@@ -18,12 +18,12 @@ sources:
   - title: "Antipodal sets of rank k in dimension 2k: A(2k, k) = 2k + 2"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k"
+    id: "https://doi.org/10.5281/zenodo.25463675"
     type: paper
-    location: "https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k"
+    location: "https://doi.org/10.5281/zenodo.25463675"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding proving A(2k, k) = 2k + 2 for every k >= 1 and A(4, 2) = 6 (5 compared main theorems and 4 supporting theorems, zero external Lean barriers). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding proving A(2k, k) = 2k + 2 for every k >= 1 and A(4, 2) = 6 (5 compared main theorems and 4 supporting theorems, zero external Lean barriers). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k."
   - title: "Higher rank antipodality"
     authors:
       - "Márton Naszódi"
