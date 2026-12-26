@@ -1,0 +1,396 @@
+{
+  "checks": [
+    {
+      "detail": "verified 348 exact affine maps across k=1..4",
+      "name": "subsets_free_sum_k1_to_k4",
+      "ok": true
+    },
+    {
+      "detail": "verified 1088 ordered +-1 sign pairs across k=1..2",
+      "name": "pm_one_sign_contradiction_k1_k2",
+      "ok": true
+    },
+    {
+      "detail": "exact (3/2)^2=9/4 > 25/13=25/13; floors 1.1066 > 1.085",
+      "name": "hash_base_improvement",
+      "ok": true
+    },
+    {
+      "detail": "exact Taylor bracket e^2/2 in (3.694, 3.695); R(5) > 2.57",
+      "name": "asymptotic_e2_half_bracket",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "k_max_sign",
+      "note": "input_param: exhaustive ordered +-1 sign-pair sweep bound",
+      "raw": "2"
+    },
+    {
+      "key": "k_max_subsets",
+      "note": "input_param: exhaustive (k+1)-subset affine-map sweep bound",
+      "raw": "4"
+    },
+    {
+      "key": "k_max_table",
+      "note": "input_param: comparison table sweep bound against NSW Theorem 1",
+      "raw": "5"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "dim_k1": {
+      "auxiliary": false,
+      "key": "dim_k1",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "dim_k2": {
+      "auxiliary": false,
+      "key": "dim_k2",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "dim_k3": {
+      "auxiliary": false,
+      "key": "dim_k3",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "dim_k4": {
+      "auxiliary": false,
+      "key": "dim_k4",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "dim_k5": {
+      "auxiliary": false,
+      "key": "dim_k5",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "e2_half_lb3": {
+      "auxiliary": false,
+      "key": "e2_half_lb3",
+      "note": "",
+      "ratio": null,
+      "raw": "3.694",
+      "tex": "3.694",
+      "word": null
+    },
+    "e2_half_ub3": {
+      "auxiliary": false,
+      "key": "e2_half_ub3",
+      "note": "",
+      "ratio": null,
+      "raw": "3.695",
+      "tex": "3.695",
+      "word": null
+    },
+    "exact_a_k1": {
+      "auxiliary": false,
+      "key": "exact_a_k1",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "exact_a_k2": {
+      "auxiliary": false,
+      "key": "exact_a_k2",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "exact_a_k3": {
+      "auxiliary": false,
+      "key": "exact_a_k3",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "exact_a_k4": {
+      "auxiliary": false,
+      "key": "exact_a_k4",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "exact_a_k5": {
+      "auxiliary": false,
+      "key": "exact_a_k5",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "hash_base_a42_lb3": {
+      "auxiliary": false,
+      "key": "hash_base_a42_lb3",
+      "note": "",
+      "ratio": null,
+      "raw": "1.106",
+      "tex": "1.106",
+      "word": null
+    },
+    "hash_base_a42_lb4": {
+      "auxiliary": false,
+      "key": "hash_base_a42_lb4",
+      "note": "",
+      "ratio": null,
+      "raw": "1.1066",
+      "tex": "1.1066",
+      "word": null
+    },
+    "hash_base_simplex_lb3": {
+      "auxiliary": false,
+      "key": "hash_base_simplex_lb3",
+      "note": "",
+      "ratio": null,
+      "raw": "1.085",
+      "tex": "1.085",
+      "word": null
+    },
+    "k_max_sign": {
+      "auxiliary": false,
+      "key": "k_max_sign",
+      "note": "input_param: exhaustive ordered +-1 sign-pair sweep bound",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "k_max_subsets": {
+      "auxiliary": false,
+      "key": "k_max_subsets",
+      "note": "input_param: exhaustive (k+1)-subset affine-map sweep bound",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "k_max_table": {
+      "auxiliary": false,
+      "key": "k_max_table",
+      "note": "input_param: comparison table sweep bound against NSW Theorem 1",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "nsw_gap_k1": {
+      "auxiliary": false,
+      "key": "nsw_gap_k1",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "nsw_gap_k2": {
+      "auxiliary": false,
+      "key": "nsw_gap_k2",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "nsw_gap_k3": {
+      "auxiliary": false,
+      "key": "nsw_gap_k3",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "nsw_gap_k4": {
+      "auxiliary": false,
+      "key": "nsw_gap_k4",
+      "note": "",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "nsw_gap_k5": {
+      "auxiliary": false,
+      "key": "nsw_gap_k5",
+      "note": "",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "nsw_k2_den": {
+      "auxiliary": false,
+      "key": "nsw_k2_den",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "nsw_k2_num": {
+      "auxiliary": false,
+      "key": "nsw_k2_num",
+      "note": "",
+      "ratio": null,
+      "raw": "81",
+      "tex": "81",
+      "word": "eighty-one"
+    },
+    "nsw_ratio_k5_lb2": {
+      "auxiliary": false,
+      "key": "nsw_ratio_k5_lb2",
+      "note": "",
+      "ratio": null,
+      "raw": "2.57",
+      "tex": "2.57",
+      "word": null
+    },
+    "nsw_ub_k1": {
+      "auxiliary": false,
+      "key": "nsw_ub_k1",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "nsw_ub_k2": {
+      "auxiliary": false,
+      "key": "nsw_ub_k2",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "nsw_ub_k3": {
+      "auxiliary": false,
+      "key": "nsw_ub_k3",
+      "note": "",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "nsw_ub_k4": {
+      "auxiliary": false,
+      "key": "nsw_ub_k4",
+      "note": "",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "nsw_ub_k5": {
+      "auxiliary": false,
+      "key": "nsw_ub_k5",
+      "note": "",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "sign_pairs_k1": {
+      "auxiliary": false,
+      "key": "sign_pairs_k1",
+      "note": "",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "sign_pairs_k2": {
+      "auxiliary": false,
+      "key": "sign_pairs_k2",
+      "note": "",
+      "ratio": null,
+      "raw": "1024",
+      "tex": "1024",
+      "word": "one thousand twenty-four"
+    },
+    "sign_pairs_total": {
+      "auxiliary": false,
+      "key": "sign_pairs_total",
+      "note": "",
+      "ratio": null,
+      "raw": "1088",
+      "tex": "1088",
+      "word": "one thousand eighty-eight"
+    },
+    "subsets_k1": {
+      "auxiliary": false,
+      "key": "subsets_k1",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "subsets_k2": {
+      "auxiliary": false,
+      "key": "subsets_k2",
+      "note": "",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "subsets_k3": {
+      "auxiliary": false,
+      "key": "subsets_k3",
+      "note": "",
+      "ratio": null,
+      "raw": "70",
+      "tex": "70",
+      "word": "seventy"
+    },
+    "subsets_k4": {
+      "auxiliary": false,
+      "key": "subsets_k4",
+      "note": "",
+      "ratio": null,
+      "raw": "252",
+      "tex": "252",
+      "word": "two hundred fifty-two"
+    },
+    "total_subsets_checked": {
+      "auxiliary": false,
+      "key": "total_subsets_checked",
+      "note": "",
+      "ratio": null,
+      "raw": "348",
+      "tex": "348",
+      "word": "three hundred forty-eight"
+    }
+  }
+}
