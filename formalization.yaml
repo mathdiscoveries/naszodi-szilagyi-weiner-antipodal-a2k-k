@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Antipodal Sets of Rank k in Dimension 2k"
+  name: "Exact Rank-k Antipodal Numbers in Dimension 2k: A(2k, k) = 2k + 2 (k >= 1)"
   description: "A set S in R^d is antipodal of rank k if, for every k + 1 points of S, some affine map sends conv(S) into the standard k-simplex and those points one-to-one onto its vertices (Naszódi, Szilágyi, and Weiner, Mathematika 71(4) 2025, e70046; arXiv:2307.16857v3). This pure-kernel Lean 4 package proves unconditionally that the largest such set in R^(2k) has exactly 2k + 2 points for every integer k >= 1, and in particular 6 points for k = 2 in R^4. The lower bound constructs the free sum of two centered k-simplices in complementary k-planes; the upper bound proves via affine dependences that any (2k + 3)-point rank-k antipodal set has affine dimension at least 2k + 1. All 5 main theorems designated for comparison and 4 supporting theorems are proved with zero sorry in the proved library, zero native_decide, and standard axioms only. Covers non-strict antipodality only (strict and Erdős variants are outside scope); A(3k, k) for k >= 2 remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/naszodi-szilagyi-weiner-antipodal-a2k-k"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["52C17", "52B05"]
 
 sources:
-  - title: "Antipodal sets of rank k in dimension 2k: A(2k, k) = 2k + 2"
+  - title: "Exact Rank-k Antipodal Numbers in Dimension 2k: A(2k, k) = 2k + 2 (k >= 1)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25463675"
@@ -173,7 +173,7 @@ automation:
         hardware: "cloud build VM"
       prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "The paper takes an affine map on S or conv(S); the Lean definition takes an affine map on the whole space, which is equivalent because an affine map on a convex hull extends. A(d, k) is expressed as the greatest element of the set of sizes of finite antipodal sets, and a separate statement covers sets not assumed finite. Sets with at most k points count as antipodal of rank k because the condition is empty for them."

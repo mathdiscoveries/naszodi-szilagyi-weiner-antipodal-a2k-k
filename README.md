@@ -1,4 +1,4 @@
-# Antipodal sets of rank k in dimension 2k (Lean 4 Formalization)
+# Exact Rank-k Antipodal Numbers in Dimension 2k: A(2k, k) = 2k + 2 (k >= 1) (Lean 4 Formalization)
 
 A set `S` in `R^d` is antipodal of rank `k` if, for every `k + 1` points of `S`, some affine map sends
 `conv(S)` into the standard `k`-simplex and sends those points one-to-one onto its vertices. Let
@@ -93,4 +93,4 @@ lake build AntipodalRank.Sanity AntipodalRank.Verify
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

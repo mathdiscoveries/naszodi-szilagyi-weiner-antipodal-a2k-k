@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Antipodal Sets of Rank k in Dimension 2k (Lean 4 Formalization)"
+title: "Exact Rank-k Antipodal Numbers in Dimension 2k: A(2k, k) = 2k + 2 (k >= 1)"
 message: "If you use this formalization, please cite it as below."
 type: software
 authors:

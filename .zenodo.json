@@ -1,5 +1,5 @@
 {
-  "title": "Antipodal Sets of Rank k in Dimension 2k (Lean 4 Formalization)",
+  "title": "Exact Rank-k Antipodal Numbers in Dimension 2k: A(2k, k) = 2k + 2 (k >= 1)",
   "upload_type": "software",
   "description": "Standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization proving that for every integer k >= 1, the maximum cardinality A(2k, k) of a non-strict (Klee-type) rank-k antipodal set in R^(2k) is exactly 2k + 2, and in particular A(4, 2) = 6 (settling a case left open by Naszodi, Szilagyi, and Weiner, Mathematika 71(4) 2025, e70046, p. 4; arXiv:2307.16857v3, p. 3). Proves all 5 main theorems designated for comparison and 4 supporting theorems unconditionally with zero sorry in the proved library, zero native_decide, and standard axioms only. Covers the non-strict notion only (strict and Erdős variants are outside scope); A(3k, k) for k >= 2 remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "creators": [
@@ -69,6 +69,21 @@
       "identifier": "https://doi.org/10.1142/S0129055X2450051X",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.17920",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://repozitorium.omikk.bme.hu/bitstreams/ea0b9a87-a7da-43b5-a71a-1fdb80b94dca/download",
+      "relation": "references",
+      "resource_type": "publication-thesis"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1203.6867",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "keywords": [
